@@ -7,3 +7,5 @@ Here is my documentation
 
 |col1|col2|
 --- | ---
+
+![sample image](https://github.com/RavenSanthiragasan/testTechnicalWriting/blob/main/arulogo.jpg)
